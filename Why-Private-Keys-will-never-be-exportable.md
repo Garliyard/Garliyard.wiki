@@ -16,6 +16,11 @@ After nullifying the association between the user's account and the address, I s
 No, the fundamental accounting system built into the daemon is the same since `bitcoin-core`'s release, the same in `litecoin-core`, and the very same in mostly every other currency.  
 The code has never changed and likely never will at this rate.
 
+## Why is the balance negative?
+The way the accounting system works is when you make a transaction, values are coming from a numerous amount of addresses on the same server that you share with other users.
+
+If any wallet service didn't limit your balance at `0.0000000`, then you could in theory take money from other users.  
+In development, I did not have this safeguard in place against myself and I was able to successfully use a balance that was stored in another account.
 
 ## TL;DR
 Exporting is a huge problem that exposes many security problems.  
