@@ -14,7 +14,7 @@ By creating an account the user accepts all risks defined in the Liability Discl
 The maintainers, and operators of Garliyard reserve the right to comply with authorities under any circumstance deemed reasonable by law. 
 
 ## Tracking of IP Addresses
-Int he event that the maintainers or operators of Garliyard find suspicious activity within the platform, they possess the ability to blacklist an IP Address from using the service without notice in good faith of protecting the project from criminal activity.
+In the event that the maintainers or operators of Garliyard find suspicious activity within the platform, they possess the ability to blacklist an IP Address from using the service without notice in good faith of protecting the project from criminal activity.
 
 The user acknowledges and accepts that their data is not being tracked with the intent to monitor, or supervise without notice. 
 
