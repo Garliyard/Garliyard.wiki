@@ -1,4 +1,4 @@
-This is a huge discussion in the cryptocurrency community, as without the private key you don't nessasarily in all forms have "complete ccontrol" over your wallet, and have to invest trust in a service like breadbox, garlicwallet or even Garliyard.
+This is a huge discussion in the cryptocurrency community, as without the private key you don't nessasarily in all forms have "complete control" over your wallet, and have to invest trust in a service like breadbox, garlicwallet or even Garliyard.
 
 ## Exporting becomes a problem.
 When I started to first write this application, this was a feature I wanted to implemented.
